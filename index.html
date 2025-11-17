@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+  <link rel="stylesheet" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+   <header class="header">
+    <a href="#" class=" logo" >Protfolio </a>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#project">Projects</a>
+      <a href="#achievement">Achievement</a>
+      <a href="#contact">Contact</a>
+      
+    </nav>
+    <div class="bx bx-moon"  id="darkMode-icon"></div>
+    <div class="bx bx-menu " id="menu-icon"></div>
+   </header>
+   <section class="home" id="home">
+    <div class="home-content">
+      <h3 >Hello,I am</h3> <br>
+      <h1>Ayushi Singh</h1> <br>
+      <p>a passionate and dedicated Full Stack Developer with a strong interest in building modern, responsive, and user-friendly web applications. I specialize in developing both the front-end and back-end of websites using technologies</p>
+      
+      <a href="newresume.pdf" class="btn"id="btn1" download>Download CV</a>
+
+    </div>
+    <div class="profession-container">
+    <div class="profession-box">
+      <div class="profession" style="--i:0">
+        <h3>web developer</h3>
+
+      </div>
+      <div class="profession" style="--i:1">
+        <h3>Freelancer</h3>
+
+      </div>
+      <div class="profession" style="--i:2">
+        <h3>content-creator</h3>
+
+      </div>
+      <div class="profession" style="--i:3">
+        <h3>web designer</h3>
+
+      </div>
+      <div class="circle"></div>
+    </div>
+    <div class="overlay">
+
+    </div>
+   </div>
+   
+   
+    
+
+  </section>
+  <section class="about" id="about">
+  <div class="about-img">
+    <img src="pro.jpg" alt="" width="300px" height="400px">
+  </div>
+
+  <div class="about-content">
+    <h2 class="heading">About <span>Me</span></h2> <br>
+    <h3>Hii, I am here to help your next project</h3><br>
+    <p>
+      A passionate Full Stack Developer with expertise in building modern, responsive, and user-friendly web applications.
+      Skilled in HTML, CSS, JavaScript, React, Node.js, and MongoDB to create complete end-to-end solutions.
+      Always eager to learn new technologies, solve complex problems, and develop innovative digital experiences.
+    </p><br>
+
+    <!-- Read More Button -->
+    <a href="#" class="btn" id="readMoreBtn">Read More</a>
+
+    <!-- Hidden Box -->
+    <div id="moreContent" style="display: none; margin-top: 15px; padding: 15px; background: #f5f5f5; border-radius: 10px; box-shadow: 0px 4px 8px rgba(0,0,0,0.2);">
+      <h3>More About Me</h3>
+      <p>
+        I specialize in creating complete full-stack solutions using modern technologies. 
+        I enjoy turning ideas into reality through coding and developing highly interactive 
+        and performance-driven websites.  
+        My goal is to build impactful digital products that provide great user experiences.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- JavaScript for Read More -->
+<script>
+  document.getElementById("readMoreBtn").addEventListener("click", function(event) {
+    event.preventDefault();
+    const content = document.getElementById("moreContent");
+
+    if (content.style.display === "none") {
+      content.style.display = "block";
+      this.textContent = "Read Less";
+    } else {
+      content.style.display = "none";
+      this.textContent = "Read More";
+    }
+  });
+</script>
+
+<div class="portfolio" id="project">
+  <h2 class="heading">Latest <span>Projects</span></h2>
+  <div class="portfolio-container">
+
+    <!-- Project 1: Cognitive Game -->
+    <div class="portfolio-box">
+      <img src="proj1.png" alt="Cognitive Game">
+      <div class="portfolio-layer">
+        <h4>Cognitive Game</h4>
+        <p>A fun and interactive game designed to improve memory, focus, and problem-solving skills.</p>
+       <a href="https://ayushi-singh16.github.io/coagnitive/">
+    <i class='bx bx-link-external' style="font-size: 30px;"></i>
+</a>
+
+      </div>
+    </div>
+
+    <!-- Project 2: Simple Resume Maker -->
+    <div class="portfolio-box">
+      <img src="proj2.png" alt="Simple Resume Maker">
+      <div class="portfolio-layer">
+        <h4>Simple Resume Maker</h4>
+        <p>An easy-to-use web app to create professional resumes quickly with a clean and modern design.</p>
+       <a href="https://ayushi-singh16.github.io/resume-maker/">
+    <i class='bx bx-link-external' style="font-size: 30px;"></i>
+</a>
+
+      </div>
+    </div>
+
+    <!-- Project 3: Study Buddy -->
+    <div class="portfolio-box">
+      <img src="proj3.png" alt="Study Buddy">
+      <div class="portfolio-layer">
+        <h4>Study Buddy</h4>
+        <p>A smart study management tool that helps students plan, track, and manage their study schedules.</p>
+       <a href="https://ayushi-singh16.github.io/studybuddy/">
+    <i class='bx bx-link-external' style="font-size: 30px;"></i>
+</a>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="testimonial-container" id="achievement">
+  <h2 class="heading">My <span>Achievements</span></h2>
+  <div class="testimonial-wrapper">
+    <div class="testimonial-box mySwiper">
+      <div class="testimonial-content swiper-wrapper">
+
+        <!-- Achievement 1 -->
+        <div class="testimonial-slide swiper-slide">
+          <img src="nptel.png" alt="NPTEL Topper">
+          <h3>NPTEL Topper</h3>
+          <p>Secured top performance in the <b>NPTEL E-Business course</b> with an outstanding score. 
+             Gained in-depth knowledge of <b>business strategies, digital marketing, 
+             online platforms, and modern e-commerce models</b>. 
+             This achievement reflects my ability to analyze problems and deliver innovative solutions 
+             in the digital business world.</p>
+        </div>
+
+        <!-- Achievement 2 -->
+        <div class="testimonial-slide swiper-slide">
+          <img src="powerbi.png" alt="Power BI Expert">
+          <h3>Certified Power BI Expert</h3>
+          <p>Successfully completed the <b>Power BI Expert Certification</b>, demonstrating strong 
+             skills in <b>data visualization, dashboard creation, and real-time analytics</b>. 
+             Learned how to convert raw data into meaningful insights, create interactive reports, 
+             and support data-driven decision-making for businesses and organizations.</p>
+        </div>
+
+        <!-- Achievement 3 -->
+        <div class="testimonial-slide swiper-slide">
+          <img src="pw .png" alt="Full Stack Development">
+          <h3>Full Stack Development Training</h3>
+          <p>Completed <b>Full Stack Web Development Training</b> with hands-on projects and practical 
+             learning. Gained proficiency in <b>HTML, CSS, JavaScript, React, Node.js, Express.js, 
+             and MySQL</b>. Developed end-to-end dynamic websites and applications, focusing on 
+             <b>responsive design, backend integration, and optimized performance</b>.</p>
+        </div>
+
+        <!-- Achievement 4 -->
+        <div class="testimonial-slide swiper-slide">
+          <img src="training.png" alt="Deployment & Maintenance">
+          <h3>Deployment & Maintenance Training</h3>
+          <p>Completed intensive training on <b>Application Deployment and Maintenance</b>. 
+             Learned how to configure servers, manage databases, and optimize web performance. 
+             Gained practical experience in <b>hosting applications, monitoring performance, 
+             debugging errors, and ensuring smooth updates</b> to deliver reliable user experiences.</p>
+        </div>
+
+      </div>
+
+      <!-- Swiper Navigation -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</div>
+
+
+<div class="contact" id="contact">
+  <h2 class="heading">Contact <span>ME!</span></h2>
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <!-- Web3Forms Access Key -->
+    <input type="hidden" name="access_key" value="a8662894-4dc6-4fc5-a1e8-a1dbf362a9cb" />
+
+    <div class="input-box">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+    </div>
+
+    <div class="input-box">
+      <input type="number" name="phone" placeholder="Mobile Number" required>
+      <input type="text" name="subject" placeholder="Email Subject" required>
+    </div>
+
+    <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+
+    <input type="submit" value="Send Message" class="btn">
+  </form>
+</div>
+
+<div class="footer">
+  <div class="footer-text">
+    <p>Copyright &copy; 2025 by Ayushi | All Right Reserved</p>
+  </div>
+  <div class="footer-iconTop">
+    <a href="#home"> <i class='bx bx-up-arrow-alt'></i></a>
+  </div>
+</div>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> 
+   <script src="script.js"></script>
+</body>
+
+</html>
